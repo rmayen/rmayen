@@ -2,45 +2,30 @@
 
 <img src="https://capsule-render.vercel.app/api/?type=waving&color=gradient&customColorList=6,12,24&height=180&section=header&text=Rene%20Mayen&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Rene Mayen" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=7C9CFF&center=true&vCenter=true&width=760&lines=Computer+Science+%40+UMBC;Full+Stack+%26+Systems+Engineering;Building+reliable%2C+well-tested+software" alt="Typing animation" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=7C9CFF&center=true&vCenter=true&width=760&lines=Computer+Science+%40+UMBC;Full+Stack+%26+Security+Engineering;Building+reliable%2C+well-tested+software" alt="Typing animation" /></a>
 
 </div>
 
-Computer Science student at UMBC (Cybersecurity track, expected December 2026) building full stack, backend, and systems software. Projects include a persistent job queue with crash recovery, a document Q&A service with cited answers and an evaluation harness, a real-time kanban app with WebSockets, a full stack help desk application, a double-entry ledger API, a data validation tool, REST APIs in Node.js, systems programs in C and C++, and defensive security tools. I focus on tested, well-documented, maintainable code.
+Computer Science graduate from UMBC (Cybersecurity track, December 2026).
+I focus on defensive security tooling and full-stack development.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rene%20Mayen-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rene-mayen-cs)
-[![Email](https://img.shields.io/badge/Email-rmayen1%40umbc.edu-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rmayen1@umbc.edu)
+[![Email](https://img.shields.io/badge/Email-mayenrene935%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mayenrene935@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-rmayen-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rmayen)
 
-## About Me
+## Featured projects
 
-- Studying Computer Science at the University of Maryland, Baltimore County
-- Interested in full stack and backend development, systems programming, and security tooling
-- Comfortable working across TypeScript, JavaScript, Python, C, C++, Java, React, Node.js, SQL, Linux, and Git
-- Currently improving my skills in operating systems internals, data structures, algorithms, and API design
+- [cerberus](https://github.com/rmayen/cerberus): A malware analysis platform for authorized labs that compares simulated runs under different conditions to reveal what a sample's behavior depends on.
+- [halotrace](https://github.com/rmayen/halotrace): Analyzes Linux SSH logs to detect brute-force and password-spraying attacks, then groups alerts into incidents for triage.
+- [boardly](https://github.com/rmayen/boardly): A real-time kanban board with user accounts, shared boards, drag-and-drop cards, and live updates over WebSockets.
+- [docqa](https://github.com/rmayen/docqa): Answers questions about your documents with cited sources, and includes an evaluation harness to measure answer quality.
+- [jobq](https://github.com/rmayen/jobq): A persistent background job queue on SQLite with retries, cron schedules, and crash recovery.
 
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,c,cpp,java,react,nodejs,express,fastapi,sqlite,linux,docker,git,github,html,css&theme=dark&perline=9" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=py,ts,cpp,fastapi,react,postgres,sqlite,docker&theme=dark&perline=8" alt="Tech stack icons" />
 </p>
-
-## Featured Projects
-
-| Project | What it shows | Tech |
-| --- | --- | --- |
-| [jobq](https://github.com/rmayen/jobq) | Persistent job queue on SQLite: priorities, backoff retries, dead letters, cron schedules, lease-based crash recovery, workers, API + dashboard; 29 tests | TypeScript, Node.js, SQLite |
-| [docqa](https://github.com/rmayen/docqa) | Document Q&A with cited answers: hybrid BM25 + embedding retrieval, swappable LLM backends (Claude, Ollama, offline stub), evaluation harness in CI; 24 tests | Python, FastAPI, Claude API |
-| [boardly](https://github.com/rmayen/boardly) | Real-time kanban: React drag-and-drop, Express + WebSockets, scrypt auth with cookie sessions, SQLite, Docker; 18 tests | React, TypeScript, WebSockets, Docker |
-| [ticketdesk](https://github.com/rmayen/ticketdesk) | Full stack help desk app: React client, Express REST API, SQLite, enforced status workflow, 16 tests, CI | React, TypeScript, Node.js, SQLite |
-| [ledgerkit](https://github.com/rmayen/ledgerkit) | Double-entry ledger API: balanced entries, idempotent transfers, overdraft protection, statements, reconciliation; 20 tests | Python, FastAPI, SQLite |
-| [datalint](https://github.com/rmayen/datalint) | Schema-driven CSV validator with normalized output, row-level exceptions, and a reconciliation summary that always adds up; 27 tests | Python, pytest |
-| [taskflow-api](https://github.com/rmayen/taskflow-api) | REST API with token auth, validation, task/project routes, persistence, and automated tests — zero runtime dependencies | Node.js, HTTP, Crypto |
-| [http-security-header-auditor](https://github.com/rmayen/http-security-header-auditor) | CLI that audits HTTP security headers, scores responses A–F, and produces JSON reports | Node.js, Security |
-| [log-threat-analyzer](https://github.com/rmayen/log-threat-analyzer) | Defensive auth-log analyzer that flags brute force, password spraying, and credential stuffing patterns | Node.js, Security |
-| [file-integrity-monitor](https://github.com/rmayen/file-integrity-monitor) | SHA-256 baseline tool that detects added, removed, or modified files in a directory tree | Node.js, Security |
-| [mini-shell](https://github.com/rmayen/mini-shell) | Cross-platform C++ shell with built-in commands, history, and external command execution | C++, Systems |
-| [store-management-app](https://github.com/rmayen/store-management-app) | Multi-role CLI store with salted SHA-256 auth, inventory, cart, and persistent activity logs | C++, OOP |
 
 ## GitHub Snapshot
 
@@ -53,15 +38,7 @@ Computer Science student at UMBC (Cybersecurity track, expected December 2026) b
   <img src="https://streak-stats.demolab.com/?user=rmayen&theme=default&hide_border=true&v=2" alt="Rene's contribution streak" width="60%" />
 </p>
 
-## Current Focus
-
-- Building stronger full-stack projects with clean frontends and reliable backend structure
-- Deepening my understanding of operating systems, memory, processes, and kernel-level concepts
-- Practicing data structures and algorithms through Java and C++ coursework
-- Writing clearer documentation so projects are easier to run, review, and maintain
-
 ## Contact
 
-I welcome opportunities in software engineering, research collaboration, and open-source work.
-
-Reach me on [LinkedIn](https://www.linkedin.com/in/rene-mayen-cs) or by email at [rmayen1@umbc.edu](mailto:rmayen1@umbc.edu).
+- [linkedin.com/in/rene-mayen-cs](https://www.linkedin.com/in/rene-mayen-cs)
+- [mayenrene935@gmail.com](mailto:mayenrene935@gmail.com)
