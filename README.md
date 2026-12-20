@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api/?type=waving&color=gradient&customColorList=6,12,24&height=180&section=header&text=Rene%20Mayen&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Rene Mayen" width="100%" />
+<img src="./assets/banner.svg" alt="Rene Mayen. Computer Science, Cybersecurity Track. UMBC 2026." width="100%" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=7C9CFF&center=true&vCenter=true&width=760&lines=Computer+Science+%40+UMBC;Full+Stack+%26+Security+Engineering;Building+reliable%2C+well-tested+software" alt="Typing animation" /></a>
 
