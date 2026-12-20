@@ -2,8 +2,6 @@
 
 <img src="./assets/banner.svg" alt="Rene Mayen. Computer Science, Cybersecurity Track. UMBC 2026." width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=7C9CFF&center=true&vCenter=true&width=760&lines=Computer+Science+%40+UMBC;Full+Stack+%26+Security+Engineering;Building+reliable%2C+well-tested+software" alt="Typing animation" /></a>
-
 </div>
 
 Computer Science graduate from UMBC (Cybersecurity track, December 2026).
@@ -15,27 +13,19 @@ I focus on defensive security tooling and full-stack development.
 
 ## Featured projects
 
-- [cerberus](https://github.com/rmayen/cerberus): A malware analysis platform for authorized labs that compares simulated runs under different conditions to reveal what a sample's behavior depends on.
-- [halotrace](https://github.com/rmayen/halotrace): Analyzes Linux SSH logs to detect brute-force and password-spraying attacks, then groups alerts into incidents for triage.
-- [boardly](https://github.com/rmayen/boardly): A real-time kanban board with user accounts, shared boards, drag-and-drop cards, and live updates over WebSockets.
-- [docqa](https://github.com/rmayen/docqa): Answers questions about your documents with cited sources, and includes an evaluation harness to measure answer quality.
-- [jobq](https://github.com/rmayen/jobq): A persistent background job queue on SQLite with retries, cron schedules, and crash recovery.
+<p align="center">
+  <a href="https://github.com/rmayen/cerberus"><img src="./assets/cerberus.svg" alt="cerberus: malware analysis sandbox that varies run conditions to reveal what a sample's behavior depends on" width="49%" /></a>
+  <a href="https://github.com/rmayen/halotrace"><img src="./assets/halotrace.svg" alt="halotrace: detects SSH brute-force and password-spray attacks and groups alerts into incidents" width="49%" /></a>
+  <a href="https://github.com/rmayen/boardly"><img src="./assets/boardly.svg" alt="boardly: real-time kanban board with accounts, shared boards, and live updates over WebSockets" width="49%" /></a>
+  <a href="https://github.com/rmayen/docqa"><img src="./assets/docqa.svg" alt="docqa: answers questions about your documents with cited sources, with an evaluation harness" width="49%" /></a>
+  <a href="https://github.com/rmayen/jobq"><img src="./assets/jobq.svg" alt="jobq: persistent background job queue with retries, cron schedules, and crash recovery" width="49%" /></a>
+  <a href="https://github.com/rmayen/linux-permission-auditor"><img src="./assets/linux-permission-auditor.svg" alt="linux-permission-auditor: audits Linux directory trees for risky file permissions" width="49%" /></a>
+</p>
 
 ## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,cpp,fastapi,react,postgres,sqlite,docker&theme=dark&perline=8" alt="Tech stack icons" />
-</p>
-
-## GitHub Snapshot
-
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rmayen&theme=default&v=2" alt="Rene's GitHub stats" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rmayen&theme=default&v=2" alt="Rene's top languages" width="41%" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com/?user=rmayen&theme=default&hide_border=true&v=2" alt="Rene's contribution streak" width="60%" />
 </p>
 
 ## Contact
