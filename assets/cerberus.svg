@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 176" width="440" height="176" role="img" aria-labelledby="t">
+  <title id="t">cerberus: Malware analysis sandbox that varies run conditions to reveal what a sample&#x27;s behavior depends on.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1a"/><stop offset="1" stop-color="#0e1a30"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f8cff"/><stop offset="1" stop-color="#39d0c8"/></linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#7fb0ff" stop-opacity=".9"/><stop offset="1" stop-color="#7fb0ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .bar  { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: grow .7s cubic-bezier(.6,0,.2,1) .3s forwards; }
+    @keyframes grow { to { transform: scaleX(1); } }
+    .edge { fill: none; stroke: #6d9eff; stroke-opacity: .3; stroke-dasharray: 1; stroke-dashoffset: 1; animation: line .9s ease-out .4s forwards; }
+    @keyframes line { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .bar { animation: none; transform: none; }
+      .edge { animation: none; stroke-dashoffset: 0; }
+      .pkt { display: none; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="439" height="175" rx="12" fill="url(#bg)" stroke="#22304a"/>
+  <path class="edge" pathLength="1" d="M336 34L366 58L396 30L416 62"/>
+  <g fill="#a9c7ff"><circle cx="336" cy="34" r="2"/><circle cx="366" cy="58" r="3"/><circle cx="396" cy="30" r="3"/><circle cx="416" cy="62" r="2"/></g>
+  <g class="pkt"><circle r="7" fill="url(#halo)"><animateMotion dur="4.0s" repeatCount="indefinite" path="M336 34L366 58L396 30L416 62"/></circle><circle r="2" fill="#fff"><animateMotion dur="4.0s" repeatCount="indefinite" path="M336 34L366 58L396 30L416 62"/></circle></g>
+  <text class="sans" x="24" y="50" font-size="24" font-weight="700" letter-spacing="-.4" fill="#f4f7fb">cerberus</text>
+  <rect class="bar" x="25" y="63" width="44" height="3" rx="1.5" fill="url(#accent)"/>
+  <text class="sans" font-size="13.5" fill="#c3cede"><tspan x="25" y="95">Malware analysis sandbox that varies run conditions</tspan><tspan x="25" y="115">to reveal what a sample&#x27;s behavior depends on.</tspan></text>
+  <text class="sans" x="25" y="150" font-size="11.5" fill="#8493aa" letter-spacing=".2">Python  /  FastAPI  /  PostgreSQL  /  React</text>
+</svg>
