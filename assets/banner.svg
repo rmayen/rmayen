@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t">
+  <title id="t">Rene Mayen. Computer Science, Cybersecurity Track. UMBC 2026.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1a"/><stop offset="1" stop-color="#0e1a30"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f8cff"/><stop offset="1" stop-color="#39d0c8"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset=".48" stop-color="#fff" stop-opacity="0"/><stop offset=".72" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#9cc4ff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#7fb0ff" stop-opacity=".9"/><stop offset="1" stop-color="#7fb0ff" stop-opacity="0"/></radialGradient>
+    <mask id="m"><rect width="1200" height="300" fill="url(#fade)"/></mask>
+    <clipPath id="card"><rect width="1200" height="300" rx="16"/></clipPath>
+    <clipPath id="l1"><rect x="40" y="62" width="620" height="84"/></clipPath>
+    <clipPath id="l2"><rect x="40" y="170" width="620" height="38"/></clipPath>
+    <clipPath id="nm"><text x="56" y="134" font-size="72" font-weight="700" letter-spacing="-1.8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif'>Rene Mayen</text></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .up   { transform: translateY(105%); transform-box: fill-box; animation: up .8s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes up { to { transform: none; } }
+    .bar  { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: grow .7s cubic-bezier(.6,0,.2,1) .7s forwards; }
+    @keyframes grow { to { transform: scaleX(1); } }
+    .fadein { opacity: 0; animation: fi .8s ease-out 1.5s forwards; }
+    @keyframes fi { to { opacity: 1; } }
+    .sheen { transform: translateX(-260px); animation: sweep 1.3s ease-in-out 1.3s forwards; }
+    @keyframes sweep { to { transform: translateX(760px); } }
+    .edge { fill: none; stroke: #6d9eff; stroke-opacity: .28; stroke-width: 1; stroke-dasharray: 1; stroke-dashoffset: 1; animation: line .9s ease-out forwards; }
+    @keyframes line { to { stroke-dashoffset: 0; } }
+    .node { fill: #a9c7ff; opacity: 0; animation: fi .5s ease-out forwards; }
+    .tw   { animation: fi .5s ease-out forwards, tw 4.5s ease-in-out infinite; }
+    @keyframes tw { 50% { opacity: .3; } }
+    .pkt  { opacity: 0; animation: fi .4s linear 2.2s forwards; }
+    @media (prefers-reduced-motion: reduce) {
+      .up, .bar, .sheen { animation: none; transform: none; }
+      .sheen { display: none; }
+      .fadein, .node, .pkt { animation: none; opacity: 1; }
+      .edge { animation: none; stroke-dashoffset: 0; }
+      .pkt { display: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <g mask="url(#m)">
+      <path class="edge" style="animation-delay:0.50s" pathLength="1" d="M668 208L716 96"/>
+      <path class="edge" style="animation-delay:0.55s" pathLength="1" d="M668 208L770 170"/>
+      <path class="edge" style="animation-delay:0.59s" pathLength="1" d="M668 208L742 268"/>
+      <path class="edge" style="animation-delay:0.64s" pathLength="1" d="M716 96L770 170"/>
+      <path class="edge" style="animation-delay:0.68s" pathLength="1" d="M716 96L846 62"/>
+      <path class="edge" style="animation-delay:0.72s" pathLength="1" d="M770 170L808 250"/>
+      <path class="edge" style="animation-delay:0.77s" pathLength="1" d="M770 170L742 268"/>
+      <path class="edge" style="animation-delay:0.81s" pathLength="1" d="M808 250L880 150"/>
+      <path class="edge" style="animation-delay:0.86s" pathLength="1" d="M808 250L742 268"/>
+      <path class="edge" style="animation-delay:0.91s" pathLength="1" d="M846 62L880 150"/>
+      <path class="edge" style="animation-delay:0.95s" pathLength="1" d="M846 62L962 96"/>
+      <path class="edge" style="animation-delay:0.99s" pathLength="1" d="M846 62L900 20"/>
+      <path class="edge" style="animation-delay:1.04s" pathLength="1" d="M880 150L930 226"/>
+      <path class="edge" style="animation-delay:1.08s" pathLength="1" d="M880 150L962 96"/>
+      <path class="edge" style="animation-delay:1.13s" pathLength="1" d="M880 150L900 20"/>
+      <path class="edge" style="animation-delay:1.17s" pathLength="1" d="M930 226L1010 170"/>
+      <path class="edge" style="animation-delay:1.22s" pathLength="1" d="M930 226L1000 280"/>
+      <path class="edge" style="animation-delay:1.27s" pathLength="1" d="M962 96L1010 170"/>
+      <path class="edge" style="animation-delay:1.31s" pathLength="1" d="M962 96L1040 48"/>
+      <path class="edge" style="animation-delay:1.35s" pathLength="1" d="M962 96L900 20"/>
+      <path class="edge" style="animation-delay:1.40s" pathLength="1" d="M1010 170L1040 48"/>
+      <path class="edge" style="animation-delay:1.44s" pathLength="1" d="M1010 170L1074 246"/>
+      <path class="edge" style="animation-delay:1.49s" pathLength="1" d="M1010 170L1000 280"/>
+      <path class="edge" style="animation-delay:1.53s" pathLength="1" d="M1040 48L1100 122"/>
+      <path class="edge" style="animation-delay:1.58s" pathLength="1" d="M1040 48L1166 70"/>
+      <path class="edge" style="animation-delay:1.62s" pathLength="1" d="M1074 246L1150 196"/>
+      <path class="edge" style="animation-delay:1.67s" pathLength="1" d="M1074 246L1000 280"/>
+      <path class="edge" style="animation-delay:1.71s" pathLength="1" d="M1074 246L1190 268"/>
+      <path class="edge" style="animation-delay:1.76s" pathLength="1" d="M1100 122L1150 196"/>
+      <path class="edge" style="animation-delay:1.80s" pathLength="1" d="M1100 122L1166 70"/>
+      <path class="edge" style="animation-delay:1.85s" pathLength="1" d="M1150 196L1166 70"/>
+      <path class="edge" style="animation-delay:1.90s" pathLength="1" d="M1150 196L1190 268"/>
+      <circle class="node tw" style="animation-delay:1.00s,2.0s" cx="668" cy="208" r="2.6"/>
+      <circle class="node" style="animation-delay:1.06s" cx="716" cy="96" r="2.6"/>
+      <circle class="node" style="animation-delay:1.12s" cx="770" cy="170" r="4.5"/>
+      <circle class="node tw" style="animation-delay:1.18s,3.11s" cx="808" cy="250" r="2.6"/>
+      <circle class="node" style="animation-delay:1.24s" cx="846" cy="62" r="2.6"/>
+      <circle class="node" style="animation-delay:1.30s" cx="880" cy="150" r="4.5"/>
+      <circle class="node tw" style="animation-delay:1.36s,4.22s" cx="930" cy="226" r="2.6"/>
+      <circle class="node" style="animation-delay:1.42s" cx="962" cy="96" r="2.6"/>
+      <circle class="node" style="animation-delay:1.48s" cx="1010" cy="170" r="4.5"/>
+      <circle class="node tw" style="animation-delay:1.54s,5.33s" cx="1040" cy="48" r="2.6"/>
+      <circle class="node" style="animation-delay:1.60s" cx="1074" cy="246" r="2.6"/>
+      <circle class="node" style="animation-delay:1.66s" cx="1100" cy="122" r="4.5"/>
+      <circle class="node tw" style="animation-delay:1.72s,6.44s" cx="1150" cy="196" r="2.6"/>
+      <circle class="node" style="animation-delay:1.78s" cx="1166" cy="70" r="2.6"/>
+      <circle class="node" style="animation-delay:1.84s" cx="742" cy="268" r="2.6"/>
+      <circle class="node tw" style="animation-delay:1.90s,7.55s" cx="1000" cy="280" r="2.6"/>
+      <circle class="node" style="animation-delay:1.96s" cx="900" cy="20" r="2.6"/>
+      <circle class="node" style="animation-delay:2.02s" cx="1190" cy="268" r="2.6"/>
+      <g class="pkt">
+        <circle r="9" fill="url(#halo)"><animateMotion dur="7s" repeatCount="indefinite" path="M668 208L770 170L880 150L1010 170L1100 122L1150 196"/></circle>
+        <circle r="2.6" fill="#fff"><animateMotion dur="7s" repeatCount="indefinite" path="M668 208L770 170L880 150L1010 170L1100 122L1150 196"/></circle>
+        <circle r="9" fill="url(#halo)"><animateMotion dur="6s" begin="1.5s" repeatCount="indefinite" path="M846 62L962 96L1010 170L930 226L808 250"/></circle>
+        <circle r="2.6" fill="#fff"><animateMotion dur="6s" begin="1.5s" repeatCount="indefinite" path="M846 62L962 96L1010 170L930 226L808 250"/></circle>
+        <circle r="9" fill="url(#halo)"><animateMotion dur="8s" begin="3s" repeatCount="indefinite" path="M1166 70L1100 122L962 96L880 150L770 170L716 96"/></circle>
+        <circle r="2.6" fill="#39d0c8"><animateMotion dur="8s" begin="3s" repeatCount="indefinite" path="M1166 70L1100 122L962 96L880 150L770 170L716 96"/></circle>
+      </g>
+    </g>
+
+    <g clip-path="url(#l1)"><text class="sans up" style="animation-delay:.15s" x="56" y="134" font-size="72" font-weight="700" letter-spacing="-1.8" fill="#f4f7fb">Rene Mayen</text></g>
+    <g clip-path="url(#nm)"><rect class="sheen" x="0" y="60" width="200" height="90" fill="url(#sheen)" transform="skewX(-18)"/></g>
+    <rect class="bar" x="58" y="156" width="96" height="4" rx="2" fill="url(#accent)"/>
+    <g clip-path="url(#l2)"><text class="sans up" style="animation-delay:.55s" x="58" y="198" font-size="25" fill="#c3cede">Computer Science, Cybersecurity Track</text></g>
+    <text class="sans fadein" x="58" y="252" font-size="16" fill="#8493aa" letter-spacing=".3">B.S. Computer Science, UMBC 2026<tspan dx="14" fill="#3a4a66">|</tspan><tspan dx="14">Full-Stack Development</tspan><tspan dx="14" fill="#3a4a66">|</tspan><tspan dx="14">Germantown, MD</tspan></text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="299" rx="16" fill="none" stroke="#22304a"/>
+</svg>
